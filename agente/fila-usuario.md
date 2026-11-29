@@ -13,3 +13,4 @@ Matérias que o agente encontrou, mas não publicou sozinho (dúvida, sensibilid
 - Texto sem nome de criança, de escola, de bairro nem do profissional citado. Foto é ilustrativa (crédito "Imagem ilustrativa"). Não publicar sem o "ok" do usuário.
 - Publicada em 17/11/2026 14:19 como notícia 419 (aprovada pelo usuário, com imagem ilustrativa e todas as redes).
 - 21/11/2026: matéria 70 (bastidores, pedido do usuário) programada para 08h como notícia 426.
+- 29/11/2026: matéria 75 (bastidores da Câmara de União da Vitória) programada para 30/11 às 08h como notícia 436, com foto da Câmara (Foto: Reprodução).
