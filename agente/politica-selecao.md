@@ -83,3 +83,9 @@ Pendentes (sem resposta nos testes; endereço a confirmar com o dono):
 - Câmaras de vereadores: todas as cidades acima
 - Entidades, escolas, hospitais e universidades: lista ainda não enviada
 - INMET alertas (alertas2.inmet.gov.br) e Portal da Cidade (www.portaldacidadeuniaodavitoria.com.br)
+
+## Capas e fotos para redes (decisão de 01/12/2026)
+- Foto única ou de uma pessoa só: manter 16:9 (1280 × 720), com o rosto centralizado.
+- Montagem com duas ou mais pessoas: menor e centralizada, com os rostos dentro da faixa central do storie (cerca de 405 px no meio do quadro 16:9). Sem fundo desfocado. Fundo liso escuro, sem degradê antigo.
+- Tarja com a palavra-chave da matéria em caixa alta, em uma ou duas linhas, de forma que caiba na faixa do storie (sem cortar nas bordas).
+- Antes de publicar uma capa, simular o recorte 9:16 e conferir que rostos e tarja aparecem inteiros.
