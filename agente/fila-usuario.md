@@ -14,3 +14,7 @@ Matérias que o agente encontrou, mas não publicou sozinho (dúvida, sensibilid
 - Publicada em 17/11/2026 14:19 como notícia 419 (aprovada pelo usuário, com imagem ilustrativa e todas as redes).
 - 21/11/2026: matéria 70 (bastidores, pedido do usuário) programada para 08h como notícia 426.
 - 29/11/2026: matéria 75 (bastidores da Câmara de União da Vitória) programada para 30/11 às 08h como notícia 436, com foto da Câmara (Foto: Reprodução).
+
+## 21/12/2026: matéria 82 já postada manualmente
+- Matéria 82 (Hussein Bakri e Emerson Bacil devem dividir o mando político no Sul do Paraná) foi postada manualmente pelo usuário no site e nas redes.
+- Não publicar pelo sistema. O arquivo `materias/82-bastidores-mando-politico-sul-parana-bakri-bacil.json` fica apenas como registro.
