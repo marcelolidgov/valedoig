@@ -23,5 +23,9 @@
  "foto": {
   "arquivo": "83-camara-devolve-foto.jpg",
   "credito": "Foto: Reprodução/Câmara Municipal de União da Vitória"
+ },
+ "agendamento": {
+  "data": "2026-12-21",
+  "hora": 16
  }
 }
